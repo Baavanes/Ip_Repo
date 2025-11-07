@@ -94,7 +94,6 @@ module user_project_example #(parameter WIDTH = 12) (
     wire [31:0] x1_wbs_dat_o;
     wire x1_wbs_ack_o;
     
-
     Neuromorphic_X1_wb i_wb (
     `ifdef USE_PG_PIN
         .VSS    (VGND),   // analog ground → map to VGND

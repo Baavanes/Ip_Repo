@@ -13,7 +13,7 @@
 
 `celldefine
 
-module Neuromorphic_X1_wb (
+module Neuromorphic_X1_beh_wb (
 
 `ifdef USE_PG_PIN
       inout VDDC,
